@@ -12,6 +12,7 @@ const emptyStudent = {
   dateOfBirth: '',
   department: '',
   semester: '',
+  status: 'Active',
   address: '',
 }
 
@@ -53,7 +54,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Profile Photo URL
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="profilePhoto"
             onChange={handleChange}
             placeholder="https://example.com/photo.jpg"
@@ -67,7 +68,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Full Name
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="fullName"
             onChange={handleChange}
             placeholder="Enter full name"
@@ -80,7 +81,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
         <label className="space-y-2">
           <span className="text-sm font-semibold text-slate-700">Email</span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="email"
             onChange={handleChange}
             placeholder="student@example.com"
@@ -95,7 +96,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Registration Number
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="registrationNumber"
             onChange={handleChange}
             placeholder="REG2026006"
@@ -110,7 +111,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Roll Number
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="rollNumber"
             onChange={handleChange}
             placeholder="CS-150"
@@ -125,7 +126,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Phone Number
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="phoneNumber"
             onChange={handleChange}
             placeholder="+91 98765 43210"
@@ -138,7 +139,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
         <label className="space-y-2">
           <span className="text-sm font-semibold text-slate-700">Gender</span>
           <select
-            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="gender"
             onChange={handleChange}
             required
@@ -156,7 +157,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Date of Birth
           </span>
           <input
-            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="dateOfBirth"
             onChange={handleChange}
             required
@@ -170,7 +171,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
             Department
           </span>
           <select
-            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="department"
             onChange={handleChange}
             required
@@ -188,7 +189,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
         <label className="space-y-2">
           <span className="text-sm font-semibold text-slate-700">Semester</span>
           <select
-            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="h-11 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="semester"
             onChange={handleChange}
             required
@@ -203,10 +204,38 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
           </select>
         </label>
 
+        <fieldset className="space-y-2">
+          <legend className="text-sm font-semibold text-slate-700">
+            Student Status
+          </legend>
+          <div className="grid grid-cols-2 gap-3">
+            {['Active', 'Inactive'].map((status) => (
+              <label
+                className={`flex h-11 cursor-pointer items-center justify-center rounded-lg border text-sm font-semibold transition ${
+                  formData.status === status
+                    ? 'border-emerald-600 bg-emerald-50 text-emerald-700'
+                    : 'border-slate-300 bg-white text-slate-600 hover:bg-slate-50'
+                }`}
+                key={status}
+              >
+                <input
+                  className="sr-only"
+                  checked={formData.status === status}
+                  name="status"
+                  onChange={handleChange}
+                  type="radio"
+                  value={status}
+                />
+                {status}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
         <label className="space-y-2 md:col-span-2">
           <span className="text-sm font-semibold text-slate-700">Address</span>
           <textarea
-            className="min-h-28 w-full resize-y rounded-lg border border-slate-300 px-3 py-3 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-50"
+            className="min-h-28 w-full resize-y rounded-lg border border-slate-300 px-3 py-3 text-sm outline-none transition focus:border-emerald-500 focus:ring-4 focus:ring-emerald-50"
             name="address"
             onChange={handleChange}
             placeholder="Enter full address"
@@ -218,7 +247,7 @@ function StudentForm({ initialValues = emptyStudent, onSubmit, submitLabel }) {
 
       <div className="mt-6 flex justify-end">
         <button
-          className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 text-sm font-semibold text-white shadow-sm shadow-indigo-200 transition hover:bg-indigo-700"
+          className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-5 text-sm font-semibold text-white shadow-sm shadow-emerald-100 transition hover:bg-emerald-700"
           type="submit"
         >
           <FiSave aria-hidden="true" />

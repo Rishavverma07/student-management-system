@@ -5,7 +5,7 @@ function NotFound() {
   return (
     <main className="flex min-h-[60vh] items-center justify-center">
       <section className="w-full max-w-xl rounded-lg border border-slate-200 bg-white p-8 text-center shadow-sm">
-        <p className="text-sm font-semibold text-indigo-700">404 Error</p>
+        <p className="text-sm font-semibold text-emerald-700">404 Error</p>
         <h1 className="mt-3 text-3xl font-bold text-slate-950">
           Page Not Found
         </h1>
@@ -14,7 +14,7 @@ function NotFound() {
         </p>
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
           <Link
-            className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 text-sm font-semibold text-white transition hover:bg-indigo-700"
+            className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 text-sm font-semibold text-white transition hover:bg-emerald-700"
             to="/"
           >
             <FiHome aria-hidden="true" />

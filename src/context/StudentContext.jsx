@@ -12,7 +12,7 @@ function StudentProvider({ children }) {
       id: `stu-${Date.now()}`,
       profilePhoto:
         studentData.profilePhoto || 'https://i.pravatar.cc/160?img=68',
-      status: 'Active',
+      status: studentData.status || 'Active',
     }
 
     setStudents((currentStudents) => [newStudent, ...currentStudents])
@@ -39,6 +39,28 @@ function StudentProvider({ children }) {
     )
   }
 
+  const toggleStudentStatus = (studentId) => {
+    setStudents((currentStudents) =>
+      currentStudents.map((student) =>
+        student.id === studentId
+          ? {
+              ...student,
+              status: student.status === 'Active' ? 'Inactive' : 'Active',
+            }
+          : student,
+      ),
+    )
+  }
+
+  const setAllStudentStatus = (status) => {
+    setStudents((currentStudents) =>
+      currentStudents.map((student) => ({
+        ...student,
+        status,
+      })),
+    )
+  }
+
   const getStudentById = (studentId) =>
     students.find((student) => student.id === studentId)
 
@@ -49,6 +71,8 @@ function StudentProvider({ children }) {
         addStudent,
         updateStudent,
         deleteStudent,
+        toggleStudentStatus,
+        setAllStudentStatus,
         getStudentById,
       }}
     >

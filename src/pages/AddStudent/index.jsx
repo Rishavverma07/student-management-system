@@ -17,7 +17,7 @@ function AddStudent() {
   return (
     <main className="space-y-6">
       <section>
-        <p className="text-sm font-medium text-indigo-700">
+        <p className="text-sm font-medium text-emerald-700">
           Student Management
         </p>
         <h1 className="mt-2 text-2xl font-bold text-slate-950 sm:text-3xl">

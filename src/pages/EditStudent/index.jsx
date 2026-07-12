@@ -26,7 +26,7 @@ function EditStudent() {
           The student record you are trying to edit does not exist.
         </p>
         <Link
-          className="inline-flex h-10 items-center rounded-lg bg-indigo-600 px-4 text-sm font-semibold text-white transition hover:bg-indigo-700"
+          className="inline-flex h-10 items-center rounded-lg bg-emerald-600 px-4 text-sm font-semibold text-white transition hover:bg-emerald-700"
           to="/students"
         >
           Back to Students
@@ -38,7 +38,7 @@ function EditStudent() {
   return (
     <main className="space-y-6">
       <section>
-        <p className="text-sm font-medium text-indigo-700">
+        <p className="text-sm font-medium text-emerald-700">
           Student Management
         </p>
         <h1 className="mt-2 text-2xl font-bold text-slate-950 sm:text-3xl">

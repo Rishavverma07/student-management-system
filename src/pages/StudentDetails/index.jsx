@@ -17,7 +17,7 @@ function StudentDetails() {
           The student profile you are looking for does not exist.
         </p>
         <Link
-          className="inline-flex h-10 items-center gap-2 rounded-lg bg-indigo-600 px-4 text-sm font-semibold text-white transition hover:bg-indigo-700"
+          className="inline-flex h-10 items-center gap-2 rounded-lg bg-emerald-600 px-4 text-sm font-semibold text-white transition hover:bg-emerald-700"
           to="/students"
         >
           <FiArrowLeft aria-hidden="true" />
@@ -48,7 +48,7 @@ function StudentDetails() {
         </Link>
 
         <Link
-          className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 text-sm font-semibold text-white shadow-sm shadow-indigo-200 transition hover:bg-indigo-700"
+          className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 text-sm font-semibold text-white shadow-sm shadow-emerald-100 transition hover:bg-emerald-700"
           to={`/students/${selectedStudent.id}/edit`}
         >
           <FiEdit3 aria-hidden="true" />
@@ -110,19 +110,19 @@ function StudentDetails() {
             </h2>
             <div className="mt-4 space-y-3">
               <p className="flex items-center gap-3 rounded-lg bg-slate-50 p-4 text-sm text-slate-700">
-                <FiMail className="h-4 w-4 text-indigo-600" aria-hidden="true" />
+                <FiMail className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                 {selectedStudent.email}
               </p>
               <p className="flex items-center gap-3 rounded-lg bg-slate-50 p-4 text-sm text-slate-700">
                 <FiPhone
-                  className="h-4 w-4 text-indigo-600"
+                  className="h-4 w-4 text-emerald-600"
                   aria-hidden="true"
                 />
                 {selectedStudent.phoneNumber}
               </p>
               <p className="flex items-start gap-3 rounded-lg bg-slate-50 p-4 text-sm leading-6 text-slate-700">
                 <FiMapPin
-                  className="mt-1 h-4 w-4 shrink-0 text-indigo-600"
+                  className="mt-1 h-4 w-4 shrink-0 text-emerald-600"
                   aria-hidden="true"
                 />
                 {selectedStudent.address}
